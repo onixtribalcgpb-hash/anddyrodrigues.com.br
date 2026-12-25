@@ -1,0 +1,2 @@
+/regulamento        /regulamento.pdf   200
+/regulamento/       /regulamento.pdf   200
