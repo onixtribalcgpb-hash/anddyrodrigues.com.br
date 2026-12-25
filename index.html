@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Anddy Rodrigues — Tribal e Fusões</title>
 <meta name="description" content="Aulas particulares, preparação física para dançarinas e dança adaptada com Anddy Rodrigues, em Campina Grande (PB) e online.">
-<link rel="icon" type="image/jpeg" href="logo.jpeg">
+<link rel="icon" type="image/jpeg" href="logo.JPEG">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
@@ -155,8 +155,26 @@ nav a:hover{color:var(--gold-light)}
 .video-frame{
   position:relative;width:100%;aspect-ratio:16/9;
   background:#000;border:1px solid var(--line);margin-top:36px;
+  overflow:hidden;
 }
-.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-cover{
+  position:absolute;inset:0;width:100%;height:100%;
+  display:block;background:#000;
+}
+.video-cover img{width:100%;height:100%;object-fit:cover;opacity:.7;transition:opacity .3s ease}
+.video-cover:hover img{opacity:.88}
+.video-play{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  width:78px;height:78px;border:1px solid var(--gold);
+  display:grid;place-items:center;background:rgba(11,10,9,.45);
+  transition:background .25s ease,border-color .25s ease;
+}
+.video-cover:hover .video-play{background:rgba(201,162,39,.28);border-color:var(--gold-light)}
+.video-play::before{
+  content:"";width:0;height:0;margin-left:6px;
+  border-left:22px solid var(--gold-light);
+  border-top:13px solid transparent;border-bottom:13px solid transparent;
+}
 .video-note{font-size:.82rem;margin-top:12px}
 .video-note a{color:var(--gold);text-decoration:underline}
 
@@ -245,6 +263,8 @@ footer .brand-logo{
   .header-in{flex-direction:column;align-items:flex-start;gap:12px}
   .stats{gap:28px}
   .hero{padding:180px 0 70px}
+  .video-play{width:58px;height:58px}
+  .video-play::before{border-left:17px solid var(--gold-light);border-top:10px solid transparent;border-bottom:10px solid transparent}
 }
 </style>
 </head>
@@ -296,16 +316,15 @@ footer .brand-logo{
   <div class="wrap">
     <p class="eyebrow">Concurso cultural de lançamento</p>
     <h2>Assista à free class e concorra a 3 prêmios</h2>
-    <p class="lead">Assista à free class, preencha o formulário e concorra a 3 prêmios pensados para apoiar a sua jornada na dança.</p>
+    <p class="lead">Assista à free class, publique o print nos stories marcando @andrezarodrigues_fusion e comente a sua frase no post oficial do concurso.</p>
 
     <div class="video-frame">
-      <iframe src="https://www.youtube.com/embed/nPgh0PbMCy0"
-              title="Free class — Anddy Rodrigues"
-              loading="lazy"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowfullscreen></iframe>
+      <a class="video-cover" href="https://youtu.be/nPgh0PbMCy0?si=6LwsWXwjeAn7OWW-" target="_blank" rel="noopener" aria-label="Assistir à free class no YouTube">
+        <img src="capa.jpg" alt="Free class — Anddy Rodrigues">
+        <span class="video-play" aria-hidden="true"></span>
+      </a>
     </div>
-    <p class="video-note">Se o vídeo não aparecer aqui, <a href="https://youtu.be/nPgh0PbMCy0" target="_blank" rel="noopener">assista direto no YouTube</a>.</p>
+    <p class="video-note">Estreia em 03/01/2027, às 19h. <a href="https://youtu.be/nPgh0PbMCy0?si=6LwsWXwjeAn7OWW-" target="_blank" rel="noopener">Assistir direto no YouTube</a>.</p>
 
     <h3 class="serif" style="margin-top:52px">Prêmios</h3>
     <ol class="steps">
@@ -329,7 +348,7 @@ footer .brand-logo{
 
     <div class="grid grid-2">
       <article class="card">
-        <div class="thumb"><img src="tribal-fusion.jpeg" alt="Anddy Rodrigues e bailarinas da Cia Ônix Tribal em cena"></div>
+        <div class="thumb"><img src="ensaio-03.jpg" alt="Anddy Rodrigues e bailarinas da Cia Ônix Tribal em cena"></div>
         <h3>Tribal Fusion</h3>
         <p>Técnica, expressão e liberdade para criar a sua dança.</p>
         <a class="btn btn-ghost" href="https://wa.me/5583981866546" target="_blank" rel="noopener">Quero me preparar</a>
@@ -343,14 +362,14 @@ footer .brand-logo{
       </article>
 
       <article class="card">
-        <div class="thumb"><img src="danca-adaptada.jpeg" alt="Dança adaptada com Anddy Rodrigues"></div>
+        <div class="thumb"><img src="danca-adaptada.jpg" alt="Dança adaptada com Anddy Rodrigues"></div>
         <h3>Dança adaptada</h3>
         <p>A dança que se ajusta a você, ao seu corpo e à sua história.</p>
         <a class="btn btn-ghost" href="https://wa.me/5583981866546" target="_blank" rel="noopener">Quero dançar com segurança</a>
       </article>
 
       <article class="card">
-        <div class="thumb"><img src="ensaio-05.jpeg" alt="Aula particular com Anddy Rodrigues"></div>
+        <div class="thumb"><img src="ensaio-05.jpg" alt="Aula particular com Anddy Rodrigues"></div>
         <h3>Aulas particulares</h3>
         <p>Um acompanhamento personalizado, no seu ritmo e com os seus objetivos.</p>
         <a class="btn btn-ghost" href="https://wa.me/5583981866546" target="_blank" rel="noopener">Quero uma aula particular</a>
@@ -442,29 +461,29 @@ footer .brand-logo{
         <p class="eyebrow">Espetáculo · 2024</p>
         <h3>A Pedra do Reino e o Lago Vermelho</h3>
         <p>Gravação completa do espetáculo de 2024.</p>
-        <a class="btn btn-ghost" href="https://www.youtube.com/@anddyrodriguesonix" target="_blank" rel="noopener">Assistir no YouTube</a>
+        <a class="btn btn-ghost" href="https://youtu.be/juj3zHZvSfw" target="_blank" rel="noopener">Assistir no YouTube</a>
       </article>
       <article class="card">
         <p class="eyebrow">Coreografia · 2019</p>
         <h3>Inconsciente</h3>
         <p>Coreografia apresentada em 2019.</p>
-        <a class="btn btn-ghost" href="https://www.youtube.com/@anddyrodriguesonix" target="_blank" rel="noopener">Assistir no YouTube</a>
+        <a class="btn btn-ghost" href="https://youtu.be/pFu3Z93ZnpQ" target="_blank" rel="noopener">Assistir no YouTube</a>
       </article>
       <article class="card">
         <p class="eyebrow">Festival</p>
-        <h3>Holly Festival</h3>
+        <h3>Holly Festival — O Festival das Cores</h3>
         <p>Cor, festa e Tribal Fusion na celebração do festival das cores.</p>
-        <a class="btn btn-ghost" href="https://www.youtube.com/@anddyrodriguesonix" target="_blank" rel="noopener">Assistir no YouTube</a>
+        <a class="btn btn-ghost" href="https://youtu.be/Rtu4irbvIr0" target="_blank" rel="noopener">Assistir no YouTube</a>
       </article>
       <article class="card">
         <p class="eyebrow">Clipe</p>
         <h3>Sober</h3>
         <p>Clipe idealizado para o NordNomads Project, com dançarinas de várias partes do mundo.</p>
-        <a class="btn btn-ghost" href="https://www.youtube.com/@anddyrodriguesonix" target="_blank" rel="noopener">Assistir no YouTube</a>
+        <a class="btn btn-ghost" href="https://youtu.be/GkG7gC_Xm70" target="_blank" rel="noopener">Assistir no YouTube</a>
       </article>
     </div>
 
-    <p style="margin-top:34px"><a class="btn btn-ghost" href="https://www.youtube.com/@anddyrodriguesonix" target="_blank" rel="noopener">Ver todos os vídeos no canal</a></p>
+    <p style="margin-top:34px"><a class="btn btn-ghost" href="https://www.youtube.com/@anddyrodriguesonyx" target="_blank" rel="noopener">Ver todos os vídeos no canal</a></p>
   </div>
 </section>
 
@@ -478,7 +497,7 @@ footer .brand-logo{
     <div class="contact-actions">
       <a class="btn btn-solid" href="https://wa.me/5583981866546" target="_blank" rel="noopener">WhatsApp (83) 98186-6546</a>
       <a class="btn btn-ghost" href="https://instagram.com/andrezarodrigues_fusion" target="_blank" rel="noopener">Instagram</a>
-      <a class="btn btn-ghost" href="https://www.youtube.com/@anddyrodriguesonix" target="_blank" rel="noopener">YouTube</a>
+      <a class="btn btn-ghost" href="https://www.youtube.com/@anddyrodriguesonyx" target="_blank" rel="noopener">YouTube</a>
     </div>
   </div>
 </section>
@@ -486,7 +505,7 @@ footer .brand-logo{
 <footer>
   <div class="wrap">
     <div class="divider" aria-hidden="true"><span></span><i></i><span></span></div>
-    <img class="brand-logo" src="logo.jpeg" alt="Anddy Rodrigues — Tribal e Fusões">
+    <img class="brand-logo" src="logo.JPEG" alt="Anddy Rodrigues — Tribal e Fusões">
     <div class="brand-name">ANDDY RODRIGUES</div>
     <p>Dança · Corpo · Movimento · Campina Grande, Paraíba</p>
     <p class="copy">© 2026 Anddy Rodrigues. Todos os direitos reservados.</p>
