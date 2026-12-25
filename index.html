@@ -1,142 +1,295 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Anddy Rodrigues — Tribal e Fusões | Dança, Preparação Física e Pilates</title>
-<meta name="description" content="Vinte anos de Tribal Fusion em Campina Grande. Aulas particulares, preparação física para dançarinas e dança adaptada para 40+ e pós-lesão.">
-<link rel="icon" type="image/png" href="logo.JPEG">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Anddy Rodrigues — Tribal e Fusões">
-<meta property="og:description" content="A dança que respeita o corpo que dança. Aulas particulares, preparação física para dançarinas e dança adaptada.">
-<meta property="og:image" content="https://anddyrodrigues.com.br/fundo-hero.jpg">
-<meta property="og:url" content="https://anddyrodrigues.com.br/">
-<meta name="twitter:card" content="summary_large_image">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anddy Rodrigues — Tribal e Fusões</title>
+<meta name="description" content="Aulas particulares, preparação física para dançarinas e dança adaptada com Anddy Rodrigues, em Campina Grande (PB) e online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
 <style>
 :root{
-  --preto:#0d0c0b;--carvao:#161412;--ouro:#c9a227;--ouro-claro:#e6c860;
-  --texto:#f2ece1;--suave:rgba(242,236,225,.74);--borda:rgba(201,162,39,.25);
+  --bg:#0b0a09;
+  --surface:#141210;
+  --gold:#c9a227;
+  --gold-light:#e2c268;
+  --text:#f4efe6;
+  --muted:#a89f92;
+  --line:rgba(201,162,39,.22);
+  --line-strong:rgba(201,162,39,.45);
 }
-*{box-sizing:border-box}
+*{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--preto);color:var(--texto);
-  font-family:"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;line-height:1.65}
-h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600;line-height:1.15;margin:0}
-a{color:inherit}
-img{max-width:100%}
-.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-.eyebrow{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ouro)}
-section{padding:80px 0;border-top:1px solid rgba(255,255,255,.06)}
-section h2{font-size:2.1rem;margin:10px 0 14px}
-.lead{max-width:58ch;color:var(--suave);margin:0 0 36px}
-.btn{display:inline-block;padding:13px 24px;border-radius:999px;text-decoration:none;
-  font-size:.9rem;font-weight:600;border:1px solid var(--ouro);transition:.25s}
-.btn-primario{background:var(--ouro);color:#141210}
-.btn-primario:hover{background:var(--ouro-claro)}
-.btn-sec:hover{background:rgba(201,162,39,.12)}
+body{
+  color:var(--text);
+  font-family:'Inter',system-ui,sans-serif;
+  font-size:16px;
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+  background-color:var(--bg);
+  background-image:
+    radial-gradient(rgba(201,162,39,.055) 1px, transparent 1.2px),
+    radial-gradient(circle at 12% 0%, rgba(201,162,39,.10), transparent 46%),
+    radial-gradient(circle at 88% 100%, rgba(201,162,39,.07), transparent 52%);
+  background-size:26px 26px, auto, auto;
+  background-repeat:repeat, no-repeat, no-repeat;
+  background-attachment:fixed;
+}
+h1,h2,h3,.serif{
+  font-family:'Cormorant Garamond',Georgia,serif;
+  font-weight:500;
+  line-height:1.15;
+  letter-spacing:.01em;
+}
+h1{font-size:clamp(2.4rem,7vw,4.6rem)}
+h2{font-size:clamp(1.9rem,4.5vw,3rem)}
+h3{font-size:clamp(1.35rem,2.6vw,1.8rem)}
+p{color:var(--muted)}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
 
-/* header */
-header{position:sticky;top:0;z-index:50;background:rgba(13,12,11,.92);
-  backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.06)}
-.header-in{display:flex;align-items:center;justify-content:space-between;gap:20px;
-  max-width:1180px;margin:0 auto;padding:14px 24px}
-.marca{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ouro)}
-.marca img{width:46px;height:46px;object-fit:contain;border-radius:6px}
-.marca-texto{display:flex;flex-direction:column;line-height:1.1;font-weight:700;letter-spacing:.02em}
-.marca-texto small{font-weight:400;font-size:.66em;opacity:.85;letter-spacing:.1em;text-transform:uppercase}
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
+
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+.eyebrow{
+  font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;
+  color:var(--gold);margin-bottom:18px;font-weight:500;
+}
+.section-head .eyebrow{display:inline-flex;align-items:center;gap:14px}
+.section-head .eyebrow::before,
+.section-head .eyebrow::after{
+  content:"";width:30px;height:1px;flex:none;background:var(--line-strong);
+}
+.lead{max-width:62ch;margin-top:14px}
+
+/* ---------- ORNAMENTOS ---------- */
+.orn{display:block;color:var(--gold);opacity:.8}
+.orn-divider{width:min(300px,76%);height:auto;margin:0 auto}
+.ornament-sep{display:flex;justify-content:center;padding:0 24px}
+.ornament-sep .orn{width:min(260px,68%);opacity:.5}
+
+/* ---------- CABEÇALHO ---------- */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  background:rgba(11,10,9,.72);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+header::after{
+  content:"";position:absolute;left:50%;bottom:-5px;
+  width:8px;height:8px;background:var(--gold);
+  transform:translateX(-50%) rotate(45deg);
+  box-shadow:0 0 0 3px var(--bg);
+}
+.header-in{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:24px;padding:14px 24px;max-width:1120px;margin:0 auto;
+}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:42px;height:42px;object-fit:contain}
+.brand span{font-family:'Cormorant Garamond',serif;font-size:1.05rem;letter-spacing:.04em;display:block;line-height:1.1}
+.brand small{display:block;font-size:.6rem;letter-spacing:.26em;color:var(--gold);text-transform:uppercase}
 nav{display:flex;flex-wrap:wrap;gap:22px}
-nav a{font-size:.84rem;letter-spacing:.04em;text-decoration:none;color:var(--suave)}
-nav a:hover{color:var(--ouro)}
+nav a{font-size:.82rem;color:var(--muted);letter-spacing:.03em;transition:color .2s}
+nav a:hover{color:var(--gold-light)}
 
-/* hero */
-.hero{position:relative;isolation:isolate;border-top:0;padding:120px 0 96px;
-  background-image:url("fundo-hero.jpg");background-size:cover;
-  background-position:center 20%;background-repeat:no-repeat}
-.hero::before{content:"";position:absolute;inset:0;z-index:-1;
-  background:linear-gradient(180deg,rgba(13,12,11,.86) 0%,rgba(13,12,11,.62) 45%,rgba(13,12,11,.94) 100%)}
-.hero h1{font-size:clamp(2.1rem,5vw,3.4rem);max-width:20ch;margin:14px 0 18px}
-.hero p{max-width:52ch;color:var(--suave)}
-.acoes{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
-.numeros{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));margin-top:64px}
-.numeros div{border-left:2px solid var(--ouro);padding-left:16px}
-.numeros strong{display:block;font-family:Georgia,serif;font-size:1.9rem;color:var(--ouro)}
-.numeros span{font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:var(--suave)}
+/* ---------- HERO ---------- */
+.hero{
+  min-height:92vh;
+  display:flex;align-items:center;
+  padding:140px 0 80px;
+  background:
+    radial-gradient(circle at 78% 28%, rgba(201,162,39,.16), transparent 55%),
+    linear-gradient(180deg,rgba(11,10,9,.74) 0%,rgba(11,10,9,.86) 60%,rgba(11,10,9,.96) 100%),
+    url('fundo-hero.jpg') center/cover no-repeat;
+}
+.hero-orn{width:min(280px,70%);margin:0 0 26px}
+.hero h1{margin:10px 0 22px;max-width:18ch}
+.hero .lead{font-size:1.02rem}
+.actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.btn{
+  display:inline-block;padding:15px 30px;border-radius:2px;
+  font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;
+  transition:all .22s ease;
+}
+.btn-solid{background:var(--gold);color:#0b0a09;font-weight:600}
+.btn-solid:hover{background:var(--gold-light)}
+.btn-ghost{border:1px solid var(--line);color:var(--text);box-shadow:inset 0 0 0 1px rgba(201,162,39,.08)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold-light)}
+.stats{
+  display:flex;flex-wrap:wrap;gap:48px;margin-top:64px;
+  padding-top:34px;border-top:1px solid var(--line);
+}
+.stat b{display:block;font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--gold-light);font-weight:500}
+.stat span{font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 
-/* concurso */
-.concurso{background:var(--carvao)}
-.caixa{border:1px solid var(--borda);border-radius:16px;padding:32px;background:rgba(201,162,39,.05)}
-.video{position:relative;padding-bottom:56.25%;height:0;border-radius:12px;overflow:hidden;margin:26px 0}
-.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.passos{list-style:none;padding:0;margin:28px 0;display:grid;gap:18px}
-.passos li{display:flex;gap:16px;align-items:flex-start}
-.passos b{flex:0 0 34px;height:34px;border-radius:50%;display:grid;place-items:center;
-  background:var(--ouro);color:#141210;font-size:.9rem}
-.selo{display:inline-block;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;
-  color:var(--ouro);border:1px solid var(--borda);border-radius:999px;padding:6px 14px}
-.aviso{font-size:.78rem;color:var(--suave);margin-top:22px}
+/* ---------- CARTÕES ---------- */
+.grid{display:grid;gap:22px;margin-top:44px}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  position:relative;
+  background:var(--surface);border:1px solid var(--line);
+  padding:32px;border-radius:3px;
+  display:flex;flex-direction:column;
+}
+.card::before,.card::after{
+  content:"";position:absolute;width:38px;height:38px;opacity:.38;pointer-events:none;
+  background-repeat:no-repeat;background-size:contain;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23c9a227' stroke-width='1.4' stroke-linecap='round'%3E%3Cpath d='M6 46V18c0-6 5-11 11-11h28'/%3E%3Cpath d='M15 46V21c0-4 3-7 7-7h24' opacity='.6'/%3E%3Cpath d='M40 7c-5 5-6 10-3 14' opacity='.8'/%3E%3C/g%3E%3C/svg%3E");
+}
+.card::before{left:10px;bottom:10px}
+.card::after{right:10px;bottom:10px;transform:scaleX(-1)}
+.card h3{color:var(--text);margin-bottom:12px}
+.card p{font-size:.94rem;flex:1}
+.card .btn{margin-top:24px;align-self:flex-start}
+.card .thumb{
+  margin:-32px -32px 26px;height:220px;
+  background:#0e0c0b;border-bottom:1px solid var(--line);overflow:hidden;
+}
+.card .thumb img{width:100%;height:100%;object-fit:cover}
 
-/* cards */
-.grade{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
-.card{border:1px solid var(--borda);border-radius:14px;padding:24px;display:flex;
-  flex-direction:column;gap:10px;background:rgba(255,255,255,.02)}
-.card h3{font-size:1.2rem}
-.card p{font-size:.94rem;color:var(--suave);margin:0 0 6px}
-.card .btn{margin-top:auto;align-self:flex-start;padding:10px 18px;font-size:.82rem}
-.capa-card{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 35%;
-  border-radius:10px;margin-bottom:16px}
+/* ---------- VÍDEO ---------- */
+.video-frame{
+  position:relative;width:100%;aspect-ratio:16/9;
+  background:#000;border:1px solid var(--line);margin-top:36px;
+  box-shadow:0 0 0 6px rgba(201,162,39,.06);
+}
+.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-note{font-size:.82rem;margin-top:12px}
+.video-note a{color:var(--gold);text-decoration:underline}
 
-/* sobre */
-.sobre p{max-width:66ch;color:var(--suave)}
-.formacao{margin:28px 0;padding:16px 20px;border-left:2px solid var(--ouro);
-  font-size:.88rem;color:var(--suave);background:rgba(201,162,39,.05)}
-.linha{list-style:none;padding:0;margin:36px 0 0;display:grid;gap:16px}
-.linha li{display:grid;grid-template-columns:80px 1fr;gap:16px;align-items:baseline;
-  border-bottom:1px solid rgba(255,255,255,.07);padding-bottom:14px}
-.linha b{color:var(--ouro);font-family:Georgia,serif;font-size:1.1rem}
+/* ---------- PASSOS ---------- */
+.steps{list-style:none;counter-reset:s;margin-top:26px;display:grid;gap:16px}
+.steps li{
+  counter-increment:s;position:relative;padding-left:46px;
+  font-size:.94rem;color:var(--muted);
+}
+.steps li::before{
+  content:counter(s);position:absolute;left:0;top:2px;
+  width:28px;height:28px;border:1px solid var(--gold);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:.72rem;color:var(--gold);
+}
+.date-line{
+  margin-top:28px;padding:18px 22px;background:var(--surface);
+  border-left:2px solid var(--gold);font-size:.92rem;color:var(--text);
+}
+.legal{font-size:.72rem;color:var(--muted);opacity:.75;margin-top:20px}
 
-/* espetaculos */
-.espetaculo{border:1px solid var(--borda);border-radius:14px;padding:26px}
-.espetaculo h3{font-size:1.15rem;margin:8px 0}
-.espetaculo p{font-size:.93rem;color:var(--suave);margin:0}
+/* ---------- GALERIA ---------- */
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:44px}
+.gallery figure{
+  position:relative;padding:8px;overflow:hidden;
+  background:var(--surface);border:1px solid var(--line);
+}
+.gallery figure::after{
+  content:"";position:absolute;inset:8px;
+  border:1px solid rgba(201,162,39,.18);pointer-events:none;
+}
+.gallery img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .6s ease}
+.gallery img:hover{transform:scale(1.04)}
 
-/* videos */
-.vid-grade{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-bottom:28px}
-.vid-card{border:1px solid var(--borda);border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:8px}
-.vid-tipo{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ouro)}
-.vid-card h3{font-size:1.1rem}
-.vid-card p{font-size:.92rem;color:var(--suave);margin:0 0 8px}
-.vid-link{margin-top:auto;font-size:.85rem;font-weight:600;text-decoration:none;color:var(--ouro)}
-.vid-link:hover{text-decoration:underline}
+/* ---------- SOBRE ---------- */
+.about{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;align-items:start;margin-top:40px}
+.about-img{
+  position:relative;border:1px solid var(--line);overflow:hidden;
+  box-shadow:0 0 0 6px rgba(201,162,39,.05);
+}
+.about-img img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.about-text p+p{margin-top:18px}
+.creds{
+  margin-top:26px;padding-top:22px;border-top:1px solid var(--line);
+  font-size:.78rem;letter-spacing:.04em;color:var(--gold-light);
+}
+.timeline{
+  list-style:none;margin-top:34px;display:grid;gap:16px;
+  position:relative;padding-left:26px;
+}
+.timeline::before{
+  content:"";position:absolute;left:0;top:6px;bottom:6px;width:1px;
+  background:linear-gradient(180deg,transparent,var(--line-strong) 12%,var(--line-strong) 88%,transparent);
+}
+.timeline li{position:relative;display:flex;gap:20px;font-size:.92rem;color:var(--muted)}
+.timeline li::before{
+  content:"";position:absolute;left:-30px;top:11px;
+  width:7px;height:7px;border:1px solid var(--gold);
+  background:var(--bg);transform:rotate(45deg);
+}
+.timeline b{
+  font-family:'Cormorant Garamond',serif;font-size:1.15rem;
+  color:var(--gold);min-width:58px;font-weight:600;
+}
 
-/* ensaios */
-.ensaios-grade{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
-.ensaios-grade figure{margin:0;position:relative;overflow:hidden;border-radius:10px}
-.ensaios-grade img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .5s ease}
-.ensaios-grade figure:hover img{transform:scale(1.04)}
-.ensaios-grade figcaption{position:absolute;left:0;right:0;bottom:0;padding:12px 14px;
-  font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;
-  background:linear-gradient(transparent,rgba(0,0,0,.78))}
+/* ---------- CONTATO ---------- */
+.contact-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
 
-/* contato */
-.contato a{color:var(--ouro);text-decoration:none}
-.contato a:hover{text-decoration:underline}
-footer{border-top:1px solid rgba(255,255,255,.08);padding:36px 0;text-align:center}
-footer strong{letter-spacing:.14em;color:var(--ouro)}
-footer p{font-size:.8rem;color:var(--suave);margin:8px 0 0}
-@media (max-width:820px){
+/* ---------- RODAPÉ ---------- */
+footer{
+  border-top:1px solid var(--line);padding:56px 0;
+  text-align:center;
+}
+footer .orn{width:min(220px,60%);opacity:.55;margin:0 auto 26px}
+footer .brand-name{
+  font-family:'Cormorant Garamond',serif;font-size:1.5rem;
+  letter-spacing:.16em;color:var(--gold-light);
+}
+footer p{font-size:.78rem;letter-spacing:.08em;margin-top:10px}
+footer .copy{margin-top:26px;opacity:.55;font-size:.7rem}
+
+/* ---------- RESPONSIVO ---------- */
+@media(max-width:900px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .about{grid-template-columns:1fr;gap:36px}
+  .about-img{max-width:340px}
+}
+@media(max-width:680px){
+  section{padding:68px 0}
+  .grid-2,.grid-4{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr}
   nav{gap:14px}
-  .hero{padding:90px 0 70px}
-  section{padding:64px 0}
+  nav a{font-size:.74rem}
+  .header-in{flex-direction:column;align-items:flex-start;gap:12px}
+  .stats{gap:28px}
+  .hero{padding:170px 0 70px}
+  .orn-divider{width:70%}
 }
 </style>
 </head>
 <body>
 
+<!-- sprite de ornamentos -->
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="orn-divider" viewBox="0 0 320 28">
+    <g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+      <path d="M6 14h92"/>
+      <path d="M222 14h92"/>
+      <path d="M98 14c10-11 24-11 32-2 6 6 13 8 20 2"/>
+      <path d="M222 14c-10-11-24-11-32-2-6 6-13 8-20 2"/>
+      <path d="M160 3l8 11-8 11-8-11z"/>
+      <circle cx="136" cy="7" r="1.5"/>
+      <circle cx="184" cy="7" r="1.5"/>
+      <circle cx="142" cy="21" r="1.1"/>
+      <circle cx="178" cy="21" r="1.1"/>
+    </g>
+  </symbol>
+  <symbol id="orn-star" viewBox="0 0 40 40">
+    <g fill="none" stroke="currentColor" stroke-width="1.1">
+      <path d="M20 3l5 12 12 5-12 5-5 12-5-12-12-5 12-5z"/>
+      <circle cx="20" cy="20" r="2.6"/>
+    </g>
+  </symbol>
+</svg>
+
+<!-- ================= CABEÇALHO ================= -->
 <header>
   <div class="header-in">
-    <a class="marca" href="#inicio">
-      <img src="logo.png" alt="Coroa da marca Anddy Rodrigues — Tribal e Fusões" width="46" height="46">
-      <span class="marca-texto">Anddy Rodrigues<small>Tribal e Fusões</small></span>
+    <a class="brand" href="#inicio">
+      <img src="logo.jpeg" alt="Anddy Rodrigues">
+      <span>Anddy Rodrigues<small>Tribal e Fusões</small></span>
     </a>
     <nav>
       <a href="#inicio">Início</a>
@@ -151,149 +304,178 @@ footer p{font-size:.8rem;color:var(--suave);margin:8px 0 0}
   </div>
 </header>
 
-<section id="inicio" class="hero">
+<!-- ================= HERO ================= -->
+<section class="hero" id="inicio">
   <div class="wrap">
-    <span class="eyebrow">Campina Grande · Paraíba</span>
+    <svg class="orn hero-orn" viewBox="0 0 320 28" aria-hidden="true"><use href="#orn-divider"/></svg>
+    <p class="eyebrow">Campina Grande · Paraíba</p>
     <h1>Vinte anos de Tribal Fusion. Agora, a dança que respeita o corpo que dança.</h1>
-    <p>Aulas particulares, preparação física para dançarinas e dança adaptada para quem quer continuar dançando com segurança, em Campina Grande e online.</p>
-    <div class="acoes">
-      <a class="btn btn-primario" href="#free-class">Assistir à free class</a>
-      <a class="btn btn-sec" href="#aulas">Conhecer as aulas</a>
-      <a class="btn btn-sec" href="https://wa.me/5583981866546" target="_blank" rel="noopener">Falar comigo no WhatsApp</a>
+    <p class="lead">Aulas particulares, preparação física para dançarinas e dança adaptada para quem quer continuar dançando com segurança, em Campina Grande e online.</p>
+    <div class="actions">
+      <a class="btn btn-solid" href="#aulas">Conhecer as aulas</a>
+      <a class="btn btn-ghost" href="https://wa.me/5583981866546" target="_blank" rel="noopener">Falar comigo no WhatsApp</a>
+      <a class="btn btn-ghost" href="#free-class">Assistir à free class</a>
     </div>
-    <div class="numeros">
-      <div><strong>20 anos</strong><span>de estrada</span></div>
-      <div><strong>+800</strong><span>alunas</span></div>
-      <div><strong>2009</strong><span>Cia Ônix Tribal</span></div>
+    <div class="stats">
+      <div class="stat"><b>20 anos</b><span>de estrada</span></div>
+      <div class="stat"><b>+800</b><span>alunas</span></div>
+      <div class="stat"><b>Cia Ônix Tribal</b><span>desde 2009</span></div>
     </div>
   </div>
 </section>
 
-<section id="free-class" class="concurso">
+<div class="ornament-sep"><svg class="orn" viewBox="0 0 320 28" aria-hidden="true"><use href="#orn-divider"/></svg></div>
+
+<!-- ================= FREE CLASS / CONCURSO ================= -->
+<section id="free-class">
   <div class="wrap">
-    <span class="eyebrow">Concurso cultural de lançamento</span>
-    <h2>Assista à free class e concorra a 3 prêmios</h2>
-    <div class="caixa">
+    <div class="section-head">
+      <p class="eyebrow">Concurso cultural de lançamento</p>
+      <h2>Assista à free class e concorra a 3 prêmios</h2>
       <p class="lead">Uma aula gratuita de seis minutos: sequência hipnótica de braços, do primeiro movimento ao waving, no seu ritmo.</p>
-
-      <div class="video">
-        <iframe src="https://www.youtube.com/embed/nPgh0PbMCy0" title="Free class — Anddy Rodrigues"
-          loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-          allowfullscreen></iframe>
-      </div>
-      <p class="aviso">Se o vídeo não aparecer aqui, <a href="https://youtu.be/nPgh0PbMCy0" target="_blank" rel="noopener">assista direto no YouTube</a>.</p>
-
-      <h3 style="margin-top:34px">Como participar</h3>
-      <ol class="passos">
-        <li><b>1</b><span>Assista à free class e guarde um print da tela.</span></li>
-        <li><b>2</b><span>Comente no post oficial do concurso completando: “Quero dançar com a Anddy porque...”. Uma frase só, até 280 caracteres.</span></li>
-      </ol>
-
-      <p class="aviso">Seguir <a href="https://www.instagram.com/andrezarodrigues_fusion/" target="_blank" rel="noopener">@andrezarodrigues_fusion</a> e marcar amigas ajuda a espalhar, mas não é obrigatório.</p>
-      <p class="aviso">As 3 frases são escolhidas pela Anddy por criatividade, conexão com a dança e verdade. Sem sorteio.</p>
-      <p style="margin-top:22px"><span class="selo">De 03/01/2027 a 20/01/2027</span></p>
-      <p class="aviso">Revelação ao vivo em 21/01/2027, às 20h.<br>Prêmios: camiseta, caneca e kit “o master” — frete grátis para todo o Brasil.</p>
-      <p style="margin-top:22px"><a class="btn btn-sec" href="regulamento.pdf" target="_blank" rel="noopener">Ler o regulamento completo</a></p>
-      <p class="aviso">Este concurso não é patrocinado, administrado nem associado ao Instagram ou à Meta.</p>
     </div>
+
+    <div class="video-frame">
+      <iframe src="https://www.youtube.com/embed/jax29sbxX3M"
+              title="Free class — Anddy Rodrigues"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen></iframe>
+    </div>
+    <p class="video-note">Se o vídeo não aparecer aqui, <a href="https://youtu.be/jax29sbxX3M" target="_blank" rel="noopener">assista direto no YouTube</a>.</p>
+
+    <h3 class="serif" style="margin-top:52px">Como participar</h3>
+    <ol class="steps">
+      <li>Assista à free class e guarde um print da tela.</li>
+      <li>Comente no post oficial do concurso completando: “Quero dançar com a Anddy porque...”. Uma frase só, até 280 caracteres.</li>
+      <li>Seguir @andrezarodrigues_fusion e marcar amigas ajuda a espalhar, mas não é obrigatório.</li>
+      <li>As 3 frases são escolhidas pela Anddy por criatividade, conexão com a dança e verdade. Sem sorteio.</li>
+    </ol>
+
+    <p class="date-line">De 03/01/2027 a 20/01/2027 · Revelação ao vivo em 21/01/2027, às 20h.</p>
+    <p style="margin-top:18px;font-size:.94rem;color:var(--text)">Prêmios: camiseta, caneca e kit “o master” — frete grátis para todo o Brasil.</p>
+    <p style="margin-top:22px"><a class="btn btn-ghost" href="/regulamento">Ler o regulamento completo</a></p>
+    <p class="legal">Este concurso não é patrocinado, administrado nem associado ao Instagram ou à Meta.</p>
   </div>
 </section>
 
+<div class="ornament-sep"><svg class="orn" viewBox="0 0 320 28" aria-hidden="true"><use href="#orn-divider"/></svg></div>
+
+<!-- ================= AULAS ================= -->
 <section id="aulas">
   <div class="wrap">
-    <span class="eyebrow">Aulas</span>
-    <h2>Escolha por onde começar</h2>
-    <p class="lead">Três formas de dançar com o mesmo cuidado com o corpo.</p>
-    <div class="grade">
+    <div class="section-head">
+      <p class="eyebrow">Aulas</p>
+      <h2>Escolha por onde começar</h2>
+      <p class="lead">Três formas de dançar com o mesmo cuidado com o corpo.</p>
+    </div>
+
+    <div class="grid grid-2">
       <article class="card">
-        <img class="capa-card" src="treino-dancarinas.jpg" alt="Anddy Rodrigues em traje esportivo preto e dourado, treinando em ginásio ao ar livre no pôr do sol" loading="lazy">
-        <span class="eyebrow">Tribal Fusion</span>
+        <h3>Tribal Fusion</h3>
+        <p>O movimento que você não consegue fazer não é falta de talento. É falta de preparo. Treino específico para quem dança tribal fusion e quer aguentar o ensaio inteiro sem dor.</p>
+        <a class="btn btn-ghost" href="https://wa.me/5583981866546" target="_blank" rel="noopener">Quero me preparar</a>
+      </article>
+
+      <article class="card">
+        <div class="thumb"><img src="treino-dancarinas.jpg" alt="Preparação física para dançarinas"></div>
         <h3>Preparação física para dançarinas</h3>
         <p>O movimento que você não consegue fazer não é falta de talento. É falta de preparo. Treino específico para quem dança tribal fusion e quer aguentar o ensaio inteiro sem dor.</p>
-        <a class="btn btn-sec" href="https://wa.me/5583981866546?text=Ol%C3%A1%2C%20quero%20saber%20sobre%20a%20prepara%C3%A7%C3%A3o%20f%C3%ADsica%20para%20dan%C3%A7arinas" target="_blank" rel="noopener">Quero me preparar</a>
+        <a class="btn btn-ghost" href="https://wa.me/5583981866546" target="_blank" rel="noopener">Quero me preparar</a>
       </article>
+
       <article class="card">
-        <span class="eyebrow">Adaptada</span>
         <h3>Dança adaptada</h3>
         <p>Você não precisa parar de dançar. Precisa de uma aula feita para o corpo que você tem hoje. Movimentos mais suaves e amplitude reduzida, para dançar com segurança.</p>
-        <a class="btn btn-sec" href="https://wa.me/5583981866546?text=Ol%C3%A1%2C%20quero%20saber%20sobre%20a%20dan%C3%A7a%20adaptada" target="_blank" rel="noopener">Quero dançar com segurança</a>
+        <a class="btn btn-ghost" href="https://wa.me/5583981866546" target="_blank" rel="noopener">Quero dançar com segurança</a>
       </article>
+
       <article class="card">
-        <span class="eyebrow">Individual</span>
         <h3>Aulas particulares</h3>
         <p>Um plano só seu, no seu ritmo: técnica, repertório, preparação para palco ou o simples prazer de dançar bem. Presenciais em Campina Grande (PB) ou online, ao vivo.</p>
-        <a class="btn btn-sec" href="https://wa.me/5583981866546?text=Ol%C3%A1%2C%20quero%20saber%20sobre%20aulas%20particulares" target="_blank" rel="noopener">Quero uma aula particular</a>
+        <a class="btn btn-ghost" href="https://wa.me/5583981866546" target="_blank" rel="noopener">Quero uma aula particular</a>
       </article>
     </div>
   </div>
 </section>
 
+<div class="ornament-sep"><svg class="orn" viewBox="0 0 320 28" aria-hidden="true"><use href="#orn-divider"/></svg></div>
+
+<!-- ================= ENSAIOS ================= -->
 <section id="ensaios">
   <div class="wrap">
-    <span class="eyebrow">Ensaio fotográfico · 2026</span>
-    <h2>Ensaios</h2>
-    <p class="lead">Retratos de estúdio e de rua que mostram o corpo, o figurino e a pesquisa visual do Tribal Fusion.</p>
-    <div class="ensaios-grade">
-      <figure>
-        <img src="ensaio-01.jpg" alt="Anddy Rodrigues com véu preto e dourado e ornamentos metálicos, sob luz do sol" loading="lazy">
-        <figcaption>Luz de sol</figcaption>
-      </figure>
-      <figure>
-        <img src="ensaio-02.jpg" alt="Anddy Rodrigues com joias de prata e detalhe vermelho, cabelo em movimento" loading="lazy">
-        <figcaption>Prata e vermelho</figcaption>
-      </figure>
-      <figure>
-        <img src="ensaio-03.jpg" alt="Anddy Rodrigues em figurino de tribal fusion com a mão estendida, luz vermelha ao fundo" loading="lazy">
-        <figcaption>Palco em vermelho</figcaption>
-      </figure>
-      <figure>
-        <img src="ensaio-04.jpg" alt="Anddy Rodrigues com coroa dourada atrás de um tecido translúcido, fundo azul" loading="lazy">
-        <figcaption>Coroa e véu</figcaption>
-      </figure>
+    <div class="section-head">
+      <p class="eyebrow">Galeria</p>
+      <h2>Ensaios</h2>
+      <p class="lead">Registros de estúdio e de processo, do treino ao palco.</p>
+    </div>
+    <div class="gallery">
+      <figure><img src="ensaio-01.jpg" alt="Ensaio de dança 1"></figure>
+      <figure><img src="ensaio-02.jpeg" alt="Ensaio de dança 2"></figure>
+      <figure><img src="ensaio-03.jpg" alt="Ensaio de dança 3"></figure>
+      <figure><img src="ensaio-04.jpg" alt="Ensaio de dança 4"></figure>
     </div>
   </div>
 </section>
 
-<section id="sobre" class="sobre">
+<div class="ornament-sep"><svg class="orn" viewBox="0 0 320 28" aria-hidden="true"><use href="#orn-divider"/></svg></div>
+
+<!-- ================= SOBRE ================= -->
+<section id="sobre">
   <div class="wrap">
-    <span class="eyebrow">Trajetória</span>
-    <h2>Sobre</h2>
-    <p class="lead">Dança, ensino e corpo caminhando juntos desde 2006.</p>
-    <h3 style="font-size:1.4rem;margin-bottom:12px">Anddy Rodrigues</h3>
-    <p>Anddy Rodrigues, antes Andreza Rodrigues, dança desde 2006 e é a pioneira do Tribal Fusion em Campina Grande. Na Paraíba, só a capital chegou antes dela.</p>
-    <p>Em 2009 fundou a Cia Ônix Tribal e, desde 2008, é professora no Centro Cultural Lourdes Ramalho, onde formou gerações de alunas.</p>
-    <p>Estudou com mestras que desenharam o estilo no mundo: Rachel Brice, Sharon Kihara, Zoe Jakes, Moria Chappell e Olga Meos. Levou suas coreografias ao Teatro Municipal Severino Cabral e a festivais pelo país. Em 2024 produziu e apresentou “A Pedra do Reino e o Lago Vermelho”, com 38 alunas em cena.</p>
-    <p>A formação vai além do palco: é graduada em Educação Física pela UEPB, com formação e atuação em Pilates voltado para coluna, e pós-graduada em Coach Bodybuilding. A dança sempre foi ferramenta para um corpo trabalhado com visão multidisciplinar.</p>
-    <p class="formacao">Graduada em Educação Física pela UEPB · Formação e atuação em Pilates com foco em coluna · Pós-graduação em Coach Bodybuilding</p>
-    <ul class="linha">
-      <li><b>2006</b><span>Primeiros passos e primeira aula de Tribal na UEPB.</span></li>
-      <li><b>2008</b><span>Professora no Centro Cultural Lourdes Ramalho.</span></li>
-      <li><b>2009</b><span>Fundação da Cia Ônix Tribal.</span></li>
-      <li><b>2016</b><span>“Cenas: Histórias que o Tribal Conta” no Teatro Municipal Severino Cabral.</span></li>
-      <li><b>2024</b><span>“A Pedra do Reino e o Lago Vermelho” com 38 alunas no palco.</span></li>
-      <li><b>2026</b><span>Novo ciclo solo, aulas particulares e workshops.</span></li>
-    </ul>
+    <div class="section-head">
+      <p class="eyebrow">Trajetória</p>
+      <h2>Dança, ensino e corpo caminhando juntos desde 2006.</h2>
+    </div>
+
+    <div class="about">
+      <div class="about-img">
+        <img src="sobre.jpg" alt="Anddy Rodrigues">
+      </div>
+      <div class="about-text">
+        <h3>Anddy Rodrigues</h3>
+        <p style="margin-top:16px">Anddy Rodrigues, antes Andreza Rodrigues, dança desde 2006 e é a pioneira do Tribal Fusion em Campina Grande. Na Paraíba, só a capital chegou antes dela.</p>
+        <p>Em 2009 fundou a Cia Ônix Tribal e, desde 2008, é professora no Centro Cultural Lourdes Ramalho, onde formou gerações de alunas.</p>
+        <p>Estudou com mestras que desenharam o estilo no mundo: Rachel Brice, Sharon Kihara, Zoe Jakes, Moria Chappell e Olga Meos. Levou suas coreografias ao Teatro Municipal Severino Cabral e a festivais pelo país. Em 2024 produziu e apresentou “A Pedra do Reino e o Lago Vermelho”, com 38 alunas em cena.</p>
+        <p>A formação vai além do palco: é graduada em Educação Física pela UEPB, com formação e atuação em Pilates voltado para coluna, e pós-graduada em Coach Bodybuilding. A dança sempre foi ferramenta para um corpo trabalhado com visão multidisciplinar.</p>
+        <p class="creds">Graduada em Educação Física pela UEPB · Formação e atuação em Pilates com foco em coluna · Pós-graduação em Coach Bodybuilding</p>
+
+        <ul class="timeline">
+          <li><b>2006</b><span>Primeiros passos e primeira aula de Tribal na UEPB.</span></li>
+          <li><b>2008</b><span>Professora no Centro Cultural Lourdes Ramalho.</span></li>
+          <li><b>2009</b><span>Fundação da Cia Ônix Tribal.</span></li>
+          <li><b>2016</b><span>“Cenas: Histórias que o Tribal Conta” no Teatro Municipal Severino Cabral.</span></li>
+          <li><b>2024</b><span>“A Pedra do Reino e o Lago Vermelho” com 38 alunas no palco.</span></li>
+          <li><b>2026</b><span>Novo ciclo solo, aulas particulares e curso online.</span></li>
+        </ul>
+      </div>
+    </div>
   </div>
 </section>
 
+<div class="ornament-sep"><svg class="orn" viewBox="0 0 320 28" aria-hidden="true"><use href="#orn-divider"/></svg></div>
+
+<!-- ================= ESPETÁCULOS ================= -->
 <section id="espetaculos">
   <div class="wrap">
-    <span class="eyebrow">Palco</span>
-    <h2>Espetáculos</h2>
-    <p class="lead">Histórias contadas com o corpo, do ensaio ao teatro.</p>
-    <div class="grade">
-      <article class="espetaculo">
-        <span class="eyebrow">2024 · Teatro Municipal Severino Cabral</span>
+    <div class="section-head">
+      <p class="eyebrow">Palco</p>
+      <h2>Histórias contadas com o corpo, do ensaio ao teatro.</h2>
+    </div>
+
+    <div class="grid grid-2">
+      <article class="card">
+        <p class="eyebrow">2024 · Teatro Municipal Severino Cabral</p>
         <h3>A Pedra do Reino e o Lago Vermelho</h3>
         <p>Espetáculo produzido e dirigido por Anddy com 38 alunas em cena, em três atos, do romance de Ariano Suassuna ao palco.</p>
       </article>
-      <article class="espetaculo">
-        <span class="eyebrow">2016 · Reapresentado em 2017</span>
+      <article class="card">
+        <p class="eyebrow">2016 · Reapresentado em 2017</p>
         <h3>Cenas: Histórias que o Tribal Conta</h3>
         <p>Com as convidadas Hianne Alves, Luciana Nóbrega e Lukas Oliver.</p>
       </article>
-      <article class="espetaculo">
-        <span class="eyebrow">2026 · Núcleo de Danças Passo a Passo</span>
+      <article class="card">
+        <p class="eyebrow">2026 · Núcleo de Danças Passo a Passo</p>
         <h3>Morana</h3>
         <p>Coreografia de Anddy para as alunas do Passo a Passo, reapresentada no Teatro Municipal Severino Cabral.</p>
       </article>
@@ -301,65 +483,76 @@ footer p{font-size:.8rem;color:var(--suave);margin:8px 0 0}
   </div>
 </section>
 
+<div class="ornament-sep"><svg class="orn" viewBox="0 0 320 28" aria-hidden="true"><use href="#orn-divider"/></svg></div>
+
+<!-- ================= VÍDEOS ================= -->
 <section id="videos">
   <div class="wrap">
-    <span class="eyebrow">YouTube</span>
-    <h2>Vídeos</h2>
-    <p class="lead">Gravações completas e cenas de palco no YouTube.</p>
-    <div class="vid-grade">
-      <article class="vid-card">
-        <span class="vid-tipo">Espetáculo · 2024</span>
+    <div class="section-head">
+      <p class="eyebrow">YouTube</p>
+      <h2>Gravações completas e cenas de palco no YouTube.</h2>
+    </div>
+
+    <div class="grid grid-4">
+      <!-- troque o href pelo link do vídeo específico -->
+      <article class="card">
+        <p class="eyebrow">Espetáculo · 2024</p>
         <h3>A Pedra do Reino e o Lago Vermelho</h3>
         <p>Gravação completa do espetáculo de 2024.</p>
-        <a class="vid-link" href="https://youtu.be/juj3zHZvSfw" target="_blank" rel="noopener">Assistir no YouTube</a>
+        <a class="btn btn-ghost" href="https://www.youtube.com/@anddyrodriguesonix" target="_blank" rel="noopener">Assistir no YouTube</a>
       </article>
-      <article class="vid-card">
-        <span class="vid-tipo">Coreografia · 2019</span>
+      <!-- troque o href pelo link do vídeo específico -->
+      <article class="card">
+        <p class="eyebrow">Coreografia · 2019</p>
         <h3>Inconsciente</h3>
         <p>Coreografia apresentada em 2019.</p>
-        <a class="vid-link" href="https://youtu.be/pFu3Z93ZnpQ" target="_blank" rel="noopener">Assistir no YouTube</a>
+        <a class="btn btn-ghost" href="https://www.youtube.com/@anddyrodriguesonix" target="_blank" rel="noopener">Assistir no YouTube</a>
       </article>
-      <article class="vid-card">
-        <span class="vid-tipo">Coreografia</span>
-        <h3>O Maskara na Polinésia</h3>
-        <p>Coreografia de Tribal Fusion apresentada por Anddy Rodrigues.</p>
-        <a class="vid-link" href="https://youtu.be/_d8hKKt_t5w" target="_blank" rel="noopener">Assistir no YouTube</a>
-      </article>
-      <article class="vid-card">
-        <span class="vid-tipo">Clipe</span>
-        <h3>Solo Ticket</h3>
-        <p>Clipe solo de Tribal Fusion.</p>
-        <a class="vid-link" href="https://youtu.be/HKvV9gdpmjU" target="_blank" rel="noopener">Assistir no YouTube</a>
-      </article>
-      <article class="vid-card">
-        <span class="vid-tipo">Festival</span>
+      <!-- troque o href pelo link do vídeo específico -->
+      <article class="card">
+        <p class="eyebrow">Festival</p>
         <h3>Holly Festival</h3>
         <p>Cor, festa e Tribal Fusion na celebração do festival das cores.</p>
-        <a class="vid-link" href="https://youtu.be/jax29sbxX3M" target="_blank" rel="noopener">Assistir no YouTube</a>
+        <a class="btn btn-ghost" href="https://www.youtube.com/@anddyrodriguesonix" target="_blank" rel="noopener">Assistir no YouTube</a>
+      </article>
+      <!-- troque o href pelo link do vídeo específico -->
+      <article class="card">
+        <p class="eyebrow">Clipe</p>
+        <h3>Sober</h3>
+        <p>Clipe idealizado para o NordNomads Project, com dançarinas de várias partes do mundo.</p>
+        <a class="btn btn-ghost" href="https://www.youtube.com/@anddyrodriguesonix" target="_blank" rel="noopener">Assistir no YouTube</a>
       </article>
     </div>
-    <a class="vid-link" href="https://www.youtube.com/@anddyrodriguesonix" target="_blank" rel="noopener">Ver todos os vídeos no canal</a>
+
+    <p style="margin-top:34px"><a class="btn btn-ghost" href="https://www.youtube.com/@anddyrodriguesonix" target="_blank" rel="noopener">Ver todos os vídeos no canal</a></p>
   </div>
 </section>
 
-<section id="contato" class="contato">
+<div class="ornament-sep"><svg class="orn" viewBox="0 0 320 28" aria-hidden="true"><use href="#orn-divider"/></svg></div>
+
+<!-- ================= CONTATO ================= -->
+<section id="contato">
   <div class="wrap">
-    <span class="eyebrow">Fale comigo</span>
-    <h2>Contato</h2>
-    <p class="lead">Para aulas particulares, workshops, coreografias e apresentações, ou só para conversar sobre dança. Respondo pessoalmente.</p>
-    <p>
-      <a href="https://wa.me/5583981866546" target="_blank" rel="noopener">WhatsApp (83) 98186-6546</a><br>
-      <a href="https://www.instagram.com/andrezarodrigues_fusion/" target="_blank" rel="noopener">Instagram</a><br>
-      <a href="https://www.youtube.com/@anddyrodriguesonix" target="_blank" rel="noopener">YouTube</a>
-    </p>
+    <div class="section-head">
+      <p class="eyebrow">Fale comigo</p>
+      <h2>Contato</h2>
+      <p class="lead">Para aulas particulares, workshops, coreografias e apresentações, ou só para conversar sobre dança. Respondo pessoalmente.</p>
+    </div>
+    <div class="contact-actions">
+      <a class="btn btn-solid" href="https://wa.me/5583981866546" target="_blank" rel="noopener">WhatsApp (83) 98186-6546</a>
+      <a class="btn btn-ghost" href="https://instagram.com/andrezarodrigues_fusion" target="_blank" rel="noopener">Instagram</a>
+      <a class="btn btn-ghost" href="https://www.youtube.com/@anddyrodriguesonix" target="_blank" rel="noopener">YouTube</a>
+    </div>
   </div>
 </section>
 
+<!-- ================= RODAPÉ ================= -->
 <footer>
   <div class="wrap">
-    <strong>ANDDY RODRIGUES</strong>
+    <svg class="orn" viewBox="0 0 320 28" aria-hidden="true"><use href="#orn-divider"/></svg>
+    <div class="brand-name">ANDDY RODRIGUES</div>
     <p>Dança · Corpo · Movimento · Campina Grande, Paraíba</p>
-    <p>© 2026 Anddy Rodrigues. Todos os direitos reservados.</p>
+    <p class="copy">© 2026 Anddy Rodrigues. Todos os direitos reservados.</p>
   </div>
 </footer>
 
