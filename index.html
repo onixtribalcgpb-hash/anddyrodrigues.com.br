@@ -48,7 +48,6 @@ img{display:block;max-width:100%}
 section{padding:88px 0}
 .lead{max-width:62ch;margin-top:14px}
 
-/* ---------- ORNAMENTO GEOMÉTRICO ---------- */
 .eyebrow{
   font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;
   color:var(--gold);margin-bottom:18px;font-weight:500;
@@ -68,7 +67,6 @@ section{padding:88px 0}
   transform:rotate(45deg);display:block;flex:none;
 }
 
-/* ---------- CABEÇALHO ---------- */
 header{
   position:fixed;top:0;left:0;right:0;z-index:50;
   background:rgba(11,10,9,.78);
@@ -81,7 +79,6 @@ header{
   gap:24px;padding:16px 24px;max-width:1120px;margin:0 auto;
 }
 .brand{display:flex;align-items:center;gap:16px}
-/* para usar a coroa, troque <span class="mark"><b>A</b></span> por <img src="logo.jpeg" alt="Anddy Rodrigues" style="width:42px"> */
 .mark{
   width:40px;height:40px;flex:none;border:1px solid var(--gold);
   display:grid;place-items:center;transform:rotate(45deg);
@@ -103,7 +100,6 @@ nav{display:flex;flex-wrap:wrap;gap:22px}
 nav a{font-size:.82rem;color:var(--muted);letter-spacing:.03em;transition:color .2s}
 nav a:hover{color:var(--gold-light)}
 
-/* ---------- HERO ---------- */
 .hero{
   min-height:92vh;display:flex;align-items:center;padding:150px 0 80px;
   background:
@@ -134,7 +130,6 @@ nav a:hover{color:var(--gold-light)}
 }
 .stat span{font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 
-/* ---------- CARTÕES ---------- */
 .grid{display:grid;gap:22px;margin-top:44px}
 .grid-2{grid-template-columns:repeat(2,1fr)}
 .grid-4{grid-template-columns:repeat(4,1fr)}
@@ -156,7 +151,6 @@ nav a:hover{color:var(--gold-light)}
 }
 .card .thumb img{width:100%;height:100%;object-fit:cover}
 
-/* ---------- VÍDEO ---------- */
 .video-frame{
   position:relative;width:100%;aspect-ratio:16/9;
   background:#000;border:1px solid var(--line);margin-top:36px;
@@ -165,7 +159,6 @@ nav a:hover{color:var(--gold-light)}
 .video-note{font-size:.82rem;margin-top:12px}
 .video-note a{color:var(--gold);text-decoration:underline}
 
-/* ---------- LISTA DE PRÊMIOS ---------- */
 .steps{list-style:none;counter-reset:s;margin-top:26px;display:grid;gap:16px}
 .steps li{
   counter-increment:s;position:relative;padding-left:46px;
@@ -184,7 +177,6 @@ nav a:hover{color:var(--gold-light)}
 }
 .legal{font-size:.72rem;color:var(--muted);opacity:.75;margin-top:20px}
 
-/* ---------- GALERIA ---------- */
 .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:44px}
 .gallery figure{
   position:relative;padding:8px;overflow:hidden;
@@ -197,7 +189,6 @@ nav a:hover{color:var(--gold-light)}
 .gallery img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .6s ease}
 .gallery img:hover{transform:scale(1.04)}
 
-/* ---------- SOBRE ---------- */
 .about{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;align-items:start;margin-top:40px}
 .about-img{
   position:relative;border:1px solid var(--line);overflow:hidden;padding:8px;
@@ -224,10 +215,8 @@ nav a:hover{color:var(--gold-light)}
   color:var(--gold);min-width:58px;font-weight:600;
 }
 
-/* ---------- CONTATO ---------- */
 .contact-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
 
-/* ---------- RODAPÉ ---------- */
 footer{border-top:1px solid var(--line);padding:56px 0;text-align:center}
 footer .brand-name{
   font-family:'Cormorant Garamond',serif;font-size:1.5rem;
@@ -237,7 +226,6 @@ footer p{font-size:.78rem;letter-spacing:.08em;margin-top:10px}
 footer .copy{margin-top:26px;opacity:.55;font-size:.7rem}
 footer .divider{margin-bottom:26px}
 
-/* ---------- RESPONSIVO ---------- */
 @media(max-width:900px){
   .grid-4{grid-template-columns:repeat(2,1fr)}
   .about{grid-template-columns:1fr;gap:36px}
@@ -257,7 +245,6 @@ footer .divider{margin-bottom:26px}
 </head>
 <body>
 
-<!-- ================= CABEÇALHO ================= -->
 <header>
   <div class="header-in">
     <a class="brand" href="#inicio">
@@ -280,7 +267,6 @@ footer .divider{margin-bottom:26px}
   </div>
 </header>
 
-<!-- ================= HERO ================= -->
 <section class="hero" id="inicio">
   <div class="wrap">
     <p class="eyebrow">Campina Grande · Paraíba</p>
@@ -301,7 +287,6 @@ footer .divider{margin-bottom:26px}
 
 <div class="divider" aria-hidden="true"><span></span><i></i><span></span></div>
 
-<!-- ================= FREE CLASS / CONCURSO ================= -->
 <section id="free-class">
   <div class="wrap">
     <p class="eyebrow">Concurso cultural de lançamento</p>
@@ -333,7 +318,6 @@ footer .divider{margin-bottom:26px}
 
 <div class="divider" aria-hidden="true"><span></span><i></i><span></span></div>
 
-<!-- ================= AULAS ================= -->
 <section id="aulas">
   <div class="wrap">
     <p class="eyebrow">Aulas</p>
@@ -370,7 +354,6 @@ footer .divider{margin-bottom:26px}
 
 <div class="divider" aria-hidden="true"><span></span><i></i><span></span></div>
 
-<!-- ================= ENSAIOS ================= -->
 <section id="ensaios">
   <div class="wrap">
     <p class="eyebrow">Galeria</p>
@@ -387,7 +370,6 @@ footer .divider{margin-bottom:26px}
 
 <div class="divider" aria-hidden="true"><span></span><i></i><span></span></div>
 
-<!-- ================= SOBRE ================= -->
 <section id="sobre">
   <div class="wrap">
     <p class="eyebrow">Trajetória</p>
@@ -416,7 +398,6 @@ footer .divider{margin-bottom:26px}
 
 <div class="divider" aria-hidden="true"><span></span><i></i><span></span></div>
 
-<!-- ================= ESPETÁCULOS ================= -->
 <section id="espetaculos">
   <div class="wrap">
     <p class="eyebrow">Palco</p>
@@ -444,35 +425,30 @@ footer .divider{margin-bottom:26px}
 
 <div class="divider" aria-hidden="true"><span></span><i></i><span></span></div>
 
-<!-- ================= VÍDEOS ================= -->
 <section id="videos">
   <div class="wrap">
     <p class="eyebrow">YouTube</p>
     <h2>Gravações completas e cenas de palco no YouTube.</h2>
 
     <div class="grid grid-4">
-      <!-- troque o href pelo link do vídeo específico -->
       <article class="card">
         <p class="eyebrow">Espetáculo · 2024</p>
         <h3>A Pedra do Reino e o Lago Vermelho</h3>
         <p>Gravação completa do espetáculo de 2024.</p>
         <a class="btn btn-ghost" href="https://www.youtube.com/@anddyrodriguesonix" target="_blank" rel="noopener">Assistir no YouTube</a>
       </article>
-      <!-- troque o href pelo link do vídeo específico -->
       <article class="card">
         <p class="eyebrow">Coreografia · 2019</p>
         <h3>Inconsciente</h3>
         <p>Coreografia apresentada em 2019.</p>
         <a class="btn btn-ghost" href="https://www.youtube.com/@anddyrodriguesonix" target="_blank" rel="noopener">Assistir no YouTube</a>
       </article>
-      <!-- troque o href pelo link do vídeo específico -->
       <article class="card">
         <p class="eyebrow">Festival</p>
         <h3>Holly Festival</h3>
         <p>Cor, festa e Tribal Fusion na celebração do festival das cores.</p>
         <a class="btn btn-ghost" href="https://www.youtube.com/@anddyrodriguesonix" target="_blank" rel="noopener">Assistir no YouTube</a>
       </article>
-      <!-- troque o href pelo link do vídeo específico -->
       <article class="card">
         <p class="eyebrow">Clipe</p>
         <h3>Sober</h3>
@@ -487,7 +463,6 @@ footer .divider{margin-bottom:26px}
 
 <div class="divider" aria-hidden="true"><span></span><i></i><span></span></div>
 
-<!-- ================= CONTATO ================= -->
 <section id="contato">
   <div class="wrap">
     <p class="eyebrow">Fale comigo</p>
@@ -501,7 +476,6 @@ footer .divider{margin-bottom:26px}
   </div>
 </section>
 
-<!-- ================= RODAPÉ ================= -->
 <footer>
   <div class="wrap">
     <div class="divider" aria-hidden="true"><span></span><i></i><span></span></div>
